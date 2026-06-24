@@ -44,10 +44,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="container-page flex flex-col items-center justify-between gap-2 py-5 text-xs text-slate-500 sm:flex-row">
           <p>© {new Date().getFullYear()} Jaman-car Kft. — Minden jog fenntartva.</p>
-          <p className="flex items-center gap-3">
-            <span>Demó weboldal · bemutató céllal készült</span>
-            <Link href="/admin" className="text-slate-600 hover:text-gold">Admin</Link>
-          </p>
+          <p>Demó weboldal · bemutató céllal készült</p>
         </div>
       </div>
     </footer>

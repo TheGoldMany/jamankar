@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Kapcsolat — Jaman-car Kft. | Kecskemét",
@@ -72,12 +71,11 @@ export default function ContactPage() {
       <div className="mx-auto mt-10 max-w-4xl rounded-3xl border border-gold/20 bg-gradient-to-br from-ink-800 to-ink-900 p-8 text-center">
         <h2 className="text-2xl font-bold text-white">Eladnád az autód nálunk?</h2>
         <p className="mx-auto mt-2 max-w-xl text-slate-300">
-          Töltsd fel az autód adatait, vagy hívj minket és segítünk az
-          értékesítésben, beszámításban.
+          Hívj minket bizalommal — segítünk az értékesítésben, készpénzes
+          felvásárlásban és beszámításban.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-4">
-          <Link href="/feltoltes" className="btn-gold">Autó feltöltése</Link>
-          <a href="tel:+36209272275" className="btn-ghost">06 20 927 2275</a>
+          <a href="tel:+36209272275" className="btn-gold">📞 06 20 927 2275</a>
         </div>
       </div>
     </div>
