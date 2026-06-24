@@ -144,12 +144,15 @@ export default function UploadPage() {
   return (
     <div className="container-page py-12">
       <div className="mx-auto max-w-3xl">
-        <h1 className="text-3xl font-bold text-white sm:text-4xl">
-          Autó feltöltése
+        <span className="inline-flex items-center gap-2 rounded-full border border-gold/30 bg-gold/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-gold">
+          Adminisztrációs felület
+        </span>
+        <h1 className="mt-4 text-3xl font-bold text-white sm:text-4xl">
+          Új autó feltöltése
         </h1>
         <p className="mt-2 text-slate-400">
-          Töltsd fel az eladó autó adatait és fotóit. A hirdetés azonnal
-          megjelenik a kínálatban.
+          Kereskedői felület — töltsd fel az eladásra kínált autó adatait és
+          fotóit. A jármű azonnal megjelenik a kínálatban.
         </p>
 
         <form onSubmit={handleSubmit} className="mt-8 space-y-8">

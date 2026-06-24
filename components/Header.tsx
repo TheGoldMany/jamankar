@@ -8,7 +8,6 @@ import { Logo } from "./Logo";
 const NAV = [
   { href: "/", label: "Főoldal" },
   { href: "/autok", label: "Kínálatunk" },
-  { href: "/feltoltes", label: "Autó feltöltése" },
   { href: "/kapcsolat", label: "Kapcsolat" },
 ];
 

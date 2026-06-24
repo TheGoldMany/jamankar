@@ -62,8 +62,8 @@ export default function HomePage() {
               <Link href="/autok" className="btn-gold">
                 Kínálat megtekintése
               </Link>
-              <Link href="/feltoltes" className="btn-ghost">
-                Eladnád az autód?
+              <Link href="/kapcsolat" className="btn-ghost">
+                Kapcsolat
               </Link>
             </div>
           </div>
@@ -121,20 +121,20 @@ export default function HomePage() {
           <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
             <div className="max-w-xl">
               <h2 className="text-2xl font-bold text-white sm:text-3xl">
-                Eladnád az autódat? Töltsd fel pár perc alatt.
+                Eladnád vagy beszámítanád az autódat?
               </h2>
               <p className="mt-3 text-slate-300">
-                Add meg az autó adatait és a fotókat — a hirdetés azonnal
-                megjelenik a kínálatunkban.
+                Hívj minket bizalommal — helyben felmérjük az autód, és korrekt
+                ajánlatot adunk készpénzes felvásárlásra vagy beszámításra.
               </p>
             </div>
             <div className="flex flex-wrap gap-4">
-              <Link href="/feltoltes" className="btn-gold">
-                Autó feltöltése
-              </Link>
-              <a href="tel:+36209272275" className="btn-ghost">
-                06 20 927 2275
+              <a href="tel:+36209272275" className="btn-gold">
+                📞 06 20 927 2275
               </a>
+              <Link href="/kapcsolat" className="btn-ghost">
+                Kapcsolat
+              </Link>
             </div>
           </div>
         </div>

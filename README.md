@@ -12,8 +12,9 @@ hangulatát, és lehetőséget adjon az **eladónak autók feltöltésére**.
   valamint többféle rendezéssel.
 - **Autó részletei** (`/autok/[id]`) — képgaléria, műszaki adatok, felszereltség,
   leírás és telefonos kapcsolatfelvétel.
-- **Autó feltöltése** (`/feltoltes`) — teljes adatlap fotófeltöltéssel (a képek
-  böngészőben átméretezve), azonnal megjelenő hirdetéssel.
+- **Admin felület** (`/admin`) — kizárólag a kereskedő számára: teljes adatlap
+  fotófeltöltéssel (a képek böngészőben átméretezve), azonnal megjelenő
+  hirdetéssel. A publikus menüből nem érhető el.
 - **Kapcsolat** (`/kapcsolat`) — elérhetőségek, nyitvatartás, beágyazott térkép.
 
 ## Technológia

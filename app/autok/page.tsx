@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Link from "next/link";
 import { useCars } from "@/lib/store";
 import { CarCard } from "@/components/CarCard";
 import { FUEL_TYPES } from "@/lib/types";
@@ -68,9 +67,9 @@ export default function InventoryPage() {
               : `${filtered.length} autó az aktuális kínálatban`}
           </p>
         </div>
-        <Link href="/feltoltes" className="btn-gold">
-          + Autó feltöltése
-        </Link>
+        <a href="tel:+36209272275" className="btn-ghost">
+          📞 06 20 927 2275
+        </a>
       </div>
 
       {/* Filters */}
